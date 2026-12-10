@@ -1,0 +1,7 @@
+qwen4-toy/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+.venv/
